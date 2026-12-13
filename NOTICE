@@ -1,0 +1,23 @@
+NOTICE
+
+The MIT License in the LICENSE file covers the documentation, templates, and
+workflow method in this repository.
+
+The character 阿南 is not covered by that license and is not licensed for
+reuse. The design locked in docs/01-定位与IP锁定.md is:
+
+- an oversized olive-brown voxel block head, about one third of body height,
+  with a fine pixel texture
+- a gold pixel letter N on the side of the head
+- a small black pixel tuft on top of the head
+- two small black rectangular eyes, no mouth and no nose
+- a smooth black stick torso and limbs
+- olive-brown block gloves and boots with a thin gold edge
+- a gold-brown voxel resource-pack backpack with an amber glowing core
+
+You may learn the production method and the voxel stick-figure grammar
+described in this repository. You may not use 阿南 as your own protagonist,
+mascot, or brand.
+
+角色「阿南」不授权复用。根目录 LICENSE 里的 MIT 许可证适用于本仓库的文档、
+模板和工作流方法。可以把方法学走，不能把阿南当作自己的主角。
