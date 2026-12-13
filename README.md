@@ -1,6 +1,12 @@
-# muse-stickman-ai-workflow
+# 阿南讲AI · 中文科普火柴人生产手册（muse-stickman-ai-workflow）
 
 **中文科普火柴人的生产手册和模板。** 选题、一手来源核源、五节点脚本、配音先行、分镜提示词、剪辑字幕、审片和发布包，按短视频账号「阿南讲AI」已经交付的 3 集写成。
+
+**适合谁：** 想做中文 AI 科普短视频、并且愿意先核对一手来源、先录配音再定画面的个人创作者或小团队。
+
+**先看什么：** 从 [docs/01-定位与IP锁定.md](docs/01-定位与IP锁定.md) 开始，按出片顺序读 8 篇文档，再复制 `templates/` 里的 3 份空白模板填第一集。
+
+**它不是什么：** 这里没有渲染器、配音程序或一键出片命令，画面、声音和剪辑要在你自己的工具里完成。
 
 This is a production playbook and templates for that Chinese explainer workflow. It is not a drop-in replacement for stickman skill engines such as [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director).
 
